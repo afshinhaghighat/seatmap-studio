@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "duplicate-ids",
+  "name": "Broken: duplicate seat IDs",
+  "currency": "USD",
+  "viewBox": {
+    "width": 200,
+    "height": 120
+  },
+  "stage": {
+    "x": 40,
+    "y": 8,
+    "width": 120,
+    "height": 24,
+    "label": "Stage"
+  },
+  "priceTiers": [
+    {
+      "id": "std",
+      "name": "Standard",
+      "priceMinor": 2500
+    }
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "name": "Main",
+      "rows": [
+        {
+          "id": "main-A",
+          "label": "A",
+          "seats": [
+            {
+              "id": "main-A-1",
+              "label": "1",
+              "x": 70,
+              "y": 60,
+              "priceTierId": "std",
+              "features": [
+                "aisle"
+              ]
+            },
+            {
+              "id": "main-A-2",
+              "label": "2",
+              "x": 100,
+              "y": 60,
+              "priceTierId": "std"
+            },
+            {
+              "id": "main-A-3",
+              "label": "3",
+              "x": 130,
+              "y": 60,
+              "priceTierId": "std",
+              "features": [
+                "aisle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "main-B",
+          "label": "B",
+          "seats": [
+            {
+              "id": "main-A-1",
+              "label": "1",
+              "x": 70,
+              "y": 90,
+              "priceTierId": "std",
+              "features": [
+                "wheelchair"
+              ]
+            },
+            {
+              "id": "main-B-2",
+              "label": "2",
+              "x": 100,
+              "y": 90,
+              "priceTierId": "std"
+            },
+            {
+              "id": "main-B-3",
+              "label": "3",
+              "x": 130,
+              "y": 90,
+              "priceTierId": "std"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

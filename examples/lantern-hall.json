@@ -1,0 +1,2257 @@
+{
+  "schemaVersion": 1,
+  "id": "lantern-hall",
+  "name": "The Lantern Hall",
+  "currency": "GBP",
+  "viewBox": {
+    "width": 1000,
+    "height": 780
+  },
+  "seatRadius": 10,
+  "stage": {
+    "x": 330,
+    "y": 34,
+    "width": 340,
+    "height": 64,
+    "label": "Stage"
+  },
+  "priceTiers": [
+    {
+      "id": "premium",
+      "name": "Premium",
+      "priceMinor": 6800,
+      "color": "#c2410c"
+    },
+    {
+      "id": "standard",
+      "name": "Standard",
+      "priceMinor": 4500,
+      "color": "#0f766e"
+    },
+    {
+      "id": "value",
+      "name": "Value",
+      "priceMinor": 2400,
+      "color": "#4f46e5"
+    },
+    {
+      "id": "box",
+      "name": "Box",
+      "priceMinor": 8500,
+      "color": "#a16207"
+    }
+  ],
+  "sections": [
+    {
+      "id": "stalls",
+      "name": "Stalls",
+      "rows": [
+        {
+          "id": "stalls-a",
+          "label": "A",
+          "seats": [
+            {
+              "id": "stalls-a-1",
+              "label": "1",
+              "x": 350,
+              "y": 150,
+              "priceTierId": "standard",
+              "features": [
+                "aisle"
+              ]
+            },
+            {
+              "id": "stalls-a-2",
+              "label": "2",
+              "x": 374.46,
+              "y": 156.69,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-a-3",
+              "label": "3",
+              "x": 399.21,
+              "y": 162.18,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-a-4",
+              "label": "4",
+              "x": 424.2,
+              "y": 166.47,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-a-5",
+              "label": "5",
+              "x": 449.37,
+              "y": 169.54,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-a-6",
+              "label": "6",
+              "x": 474.65,
+              "y": 171.38,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-a-7",
+              "label": "7",
+              "x": 500,
+              "y": 172,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-a-8",
+              "label": "8",
+              "x": 525.35,
+              "y": 171.38,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-a-9",
+              "label": "9",
+              "x": 550.63,
+              "y": 169.54,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-a-10",
+              "label": "10",
+              "x": 575.8,
+              "y": 166.47,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-a-11",
+              "label": "11",
+              "x": 600.79,
+              "y": 162.18,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-a-12",
+              "label": "12",
+              "x": 625.54,
+              "y": 156.69,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-a-13",
+              "label": "13",
+              "x": 650,
+              "y": 150,
+              "priceTierId": "standard",
+              "features": [
+                "aisle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stalls-b",
+          "label": "B",
+          "seats": [
+            {
+              "id": "stalls-b-1",
+              "label": "1",
+              "x": 337,
+              "y": 181,
+              "priceTierId": "standard",
+              "features": [
+                "aisle"
+              ]
+            },
+            {
+              "id": "stalls-b-2",
+              "label": "2",
+              "x": 361.51,
+              "y": 187.84,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-b-3",
+              "label": "3",
+              "x": 386.3,
+              "y": 193.56,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-b-4",
+              "label": "4",
+              "x": 411.32,
+              "y": 198.15,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-b-5",
+              "label": "5",
+              "x": 436.53,
+              "y": 201.6,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-b-6",
+              "label": "6",
+              "x": 461.86,
+              "y": 203.9,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-b-7",
+              "label": "7",
+              "x": 487.28,
+              "y": 205.06,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-b-8",
+              "label": "8",
+              "x": 512.72,
+              "y": 205.06,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-b-9",
+              "label": "9",
+              "x": 538.14,
+              "y": 203.9,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-b-10",
+              "label": "10",
+              "x": 563.47,
+              "y": 201.6,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-b-11",
+              "label": "11",
+              "x": 588.68,
+              "y": 198.15,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-b-12",
+              "label": "12",
+              "x": 613.7,
+              "y": 193.56,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-b-13",
+              "label": "13",
+              "x": 638.49,
+              "y": 187.84,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-b-14",
+              "label": "14",
+              "x": 663,
+              "y": 181,
+              "priceTierId": "standard",
+              "features": [
+                "aisle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stalls-c",
+          "label": "C",
+          "seats": [
+            {
+              "id": "stalls-c-1",
+              "label": "1",
+              "x": 324,
+              "y": 212,
+              "priceTierId": "premium",
+              "features": [
+                "aisle"
+              ]
+            },
+            {
+              "id": "stalls-c-2",
+              "label": "2",
+              "x": 348.55,
+              "y": 218.97,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-c-3",
+              "label": "3",
+              "x": 373.37,
+              "y": 224.88,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-c-4",
+              "label": "4",
+              "x": 398.42,
+              "y": 229.74,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-c-5",
+              "label": "5",
+              "x": 423.65,
+              "y": 233.52,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-c-6",
+              "label": "6",
+              "x": 449.02,
+              "y": 236.23,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-c-7",
+              "label": "7",
+              "x": 474.49,
+              "y": 237.86,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-c-8",
+              "label": "8",
+              "x": 500,
+              "y": 238.4,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-c-9",
+              "label": "9",
+              "x": 525.51,
+              "y": 237.86,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-c-10",
+              "label": "10",
+              "x": 550.98,
+              "y": 236.23,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-c-11",
+              "label": "11",
+              "x": 576.35,
+              "y": 233.52,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-c-12",
+              "label": "12",
+              "x": 601.58,
+              "y": 229.74,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-c-13",
+              "label": "13",
+              "x": 626.63,
+              "y": 224.88,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-c-14",
+              "label": "14",
+              "x": 651.45,
+              "y": 218.97,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-c-15",
+              "label": "15",
+              "x": 676,
+              "y": 212,
+              "priceTierId": "premium",
+              "features": [
+                "aisle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stalls-d",
+          "label": "D",
+          "seats": [
+            {
+              "id": "stalls-d-1",
+              "label": "1",
+              "x": 311,
+              "y": 243,
+              "priceTierId": "premium",
+              "features": [
+                "aisle"
+              ]
+            },
+            {
+              "id": "stalls-d-2",
+              "label": "2",
+              "x": 335.58,
+              "y": 250.08,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-d-3",
+              "label": "3",
+              "x": 360.43,
+              "y": 256.17,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-d-4",
+              "label": "4",
+              "x": 385.5,
+              "y": 261.25,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-d-5",
+              "label": "5",
+              "x": 410.75,
+              "y": 265.33,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-d-6",
+              "label": "6",
+              "x": 436.15,
+              "y": 268.4,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-d-7",
+              "label": "7",
+              "x": 461.65,
+              "y": 270.45,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-d-8",
+              "label": "8",
+              "x": 487.21,
+              "y": 271.47,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-d-9",
+              "label": "9",
+              "x": 512.79,
+              "y": 271.47,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-d-10",
+              "label": "10",
+              "x": 538.35,
+              "y": 270.45,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-d-11",
+              "label": "11",
+              "x": 563.85,
+              "y": 268.4,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-d-12",
+              "label": "12",
+              "x": 589.25,
+              "y": 265.33,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-d-13",
+              "label": "13",
+              "x": 614.5,
+              "y": 261.25,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-d-14",
+              "label": "14",
+              "x": 639.57,
+              "y": 256.17,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-d-15",
+              "label": "15",
+              "x": 664.42,
+              "y": 250.08,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-d-16",
+              "label": "16",
+              "x": 689,
+              "y": 243,
+              "priceTierId": "premium",
+              "features": [
+                "aisle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stalls-e",
+          "label": "E",
+          "seats": [
+            {
+              "id": "stalls-e-1",
+              "label": "1",
+              "x": 298,
+              "y": 274,
+              "priceTierId": "premium",
+              "features": [
+                "aisle"
+              ]
+            },
+            {
+              "id": "stalls-e-2",
+              "label": "2",
+              "x": 322.61,
+              "y": 281.18,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-e-3",
+              "label": "3",
+              "x": 347.48,
+              "y": 287.42,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-e-4",
+              "label": "4",
+              "x": 372.57,
+              "y": 292.71,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-e-5",
+              "label": "5",
+              "x": 397.83,
+              "y": 297.06,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-e-6",
+              "label": "6",
+              "x": 423.25,
+              "y": 300.44,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-e-7",
+              "label": "7",
+              "x": 448.77,
+              "y": 302.86,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-e-8",
+              "label": "8",
+              "x": 474.37,
+              "y": 304.32,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-e-9",
+              "label": "9",
+              "x": 500,
+              "y": 304.8,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-e-10",
+              "label": "10",
+              "x": 525.63,
+              "y": 304.32,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-e-11",
+              "label": "11",
+              "x": 551.23,
+              "y": 302.86,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-e-12",
+              "label": "12",
+              "x": 576.75,
+              "y": 300.44,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-e-13",
+              "label": "13",
+              "x": 602.17,
+              "y": 297.06,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-e-14",
+              "label": "14",
+              "x": 627.43,
+              "y": 292.71,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-e-15",
+              "label": "15",
+              "x": 652.52,
+              "y": 287.42,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-e-16",
+              "label": "16",
+              "x": 677.39,
+              "y": 281.18,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-e-17",
+              "label": "17",
+              "x": 702,
+              "y": 274,
+              "priceTierId": "premium",
+              "features": [
+                "aisle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stalls-f",
+          "label": "F",
+          "seats": [
+            {
+              "id": "stalls-f-1",
+              "label": "1",
+              "x": 285,
+              "y": 305,
+              "priceTierId": "premium",
+              "features": [
+                "aisle"
+              ]
+            },
+            {
+              "id": "stalls-f-2",
+              "label": "2",
+              "x": 309.64,
+              "y": 312.26,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-3",
+              "label": "3",
+              "x": 334.52,
+              "y": 318.64,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-4",
+              "label": "4",
+              "x": 359.62,
+              "y": 324.12,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-5",
+              "label": "5",
+              "x": 384.9,
+              "y": 328.7,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-6",
+              "label": "6",
+              "x": 410.32,
+              "y": 332.37,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-7",
+              "label": "7",
+              "x": 435.86,
+              "y": 335.13,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-8",
+              "label": "8",
+              "x": 461.48,
+              "y": 336.96,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-9",
+              "label": "9",
+              "x": 487.16,
+              "y": 337.88,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-10",
+              "label": "10",
+              "x": 512.84,
+              "y": 337.88,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-11",
+              "label": "11",
+              "x": 538.52,
+              "y": 336.96,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-12",
+              "label": "12",
+              "x": 564.14,
+              "y": 335.13,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-13",
+              "label": "13",
+              "x": 589.68,
+              "y": 332.37,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-14",
+              "label": "14",
+              "x": 615.1,
+              "y": 328.7,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-15",
+              "label": "15",
+              "x": 640.38,
+              "y": 324.12,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-16",
+              "label": "16",
+              "x": 665.48,
+              "y": 318.64,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-17",
+              "label": "17",
+              "x": 690.36,
+              "y": 312.26,
+              "priceTierId": "premium"
+            },
+            {
+              "id": "stalls-f-18",
+              "label": "18",
+              "x": 715,
+              "y": 305,
+              "priceTierId": "premium",
+              "features": [
+                "aisle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stalls-g",
+          "label": "G",
+          "seats": [
+            {
+              "id": "stalls-g-1",
+              "label": "1",
+              "x": 272,
+              "y": 336,
+              "priceTierId": "standard",
+              "features": [
+                "aisle"
+              ]
+            },
+            {
+              "id": "stalls-g-2",
+              "label": "2",
+              "x": 296.66,
+              "y": 343.34,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-3",
+              "label": "3",
+              "x": 321.56,
+              "y": 349.84,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-4",
+              "label": "4",
+              "x": 346.67,
+              "y": 355.49,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-5",
+              "label": "5",
+              "x": 371.95,
+              "y": 360.28,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-6",
+              "label": "6",
+              "x": 397.38,
+              "y": 364.2,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-7",
+              "label": "7",
+              "x": 422.93,
+              "y": 367.26,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-8",
+              "label": "8",
+              "x": 448.57,
+              "y": 369.45,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-9",
+              "label": "9",
+              "x": 474.27,
+              "y": 370.76,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-10",
+              "label": "10",
+              "x": 500,
+              "y": 371.2,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-11",
+              "label": "11",
+              "x": 525.73,
+              "y": 370.76,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-12",
+              "label": "12",
+              "x": 551.43,
+              "y": 369.45,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-13",
+              "label": "13",
+              "x": 577.07,
+              "y": 367.26,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-14",
+              "label": "14",
+              "x": 602.62,
+              "y": 364.2,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-15",
+              "label": "15",
+              "x": 628.05,
+              "y": 360.28,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-16",
+              "label": "16",
+              "x": 653.33,
+              "y": 355.49,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-17",
+              "label": "17",
+              "x": 678.44,
+              "y": 349.84,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-18",
+              "label": "18",
+              "x": 703.34,
+              "y": 343.34,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-g-19",
+              "label": "19",
+              "x": 728,
+              "y": 336,
+              "priceTierId": "standard",
+              "features": [
+                "aisle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stalls-h",
+          "label": "H",
+          "seats": [
+            {
+              "id": "stalls-h-1",
+              "label": "1",
+              "x": 259,
+              "y": 367,
+              "priceTierId": "standard",
+              "features": [
+                "aisle"
+              ]
+            },
+            {
+              "id": "stalls-h-2",
+              "label": "2",
+              "x": 283.68,
+              "y": 374.41,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-3",
+              "label": "3",
+              "x": 308.59,
+              "y": 381.02,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-4",
+              "label": "4",
+              "x": 333.71,
+              "y": 386.82,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-5",
+              "label": "5",
+              "x": 358.99,
+              "y": 391.8,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-6",
+              "label": "6",
+              "x": 384.43,
+              "y": 395.96,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-7",
+              "label": "7",
+              "x": 409.99,
+              "y": 399.29,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-8",
+              "label": "8",
+              "x": 435.64,
+              "y": 401.79,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-9",
+              "label": "9",
+              "x": 461.35,
+              "y": 403.46,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-10",
+              "label": "10",
+              "x": 487.11,
+              "y": 404.3,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-11",
+              "label": "11",
+              "x": 512.89,
+              "y": 404.3,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-12",
+              "label": "12",
+              "x": 538.65,
+              "y": 403.46,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-13",
+              "label": "13",
+              "x": 564.36,
+              "y": 401.79,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-14",
+              "label": "14",
+              "x": 590.01,
+              "y": 399.29,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-15",
+              "label": "15",
+              "x": 615.57,
+              "y": 395.96,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-16",
+              "label": "16",
+              "x": 641.01,
+              "y": 391.8,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-17",
+              "label": "17",
+              "x": 666.29,
+              "y": 386.82,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-18",
+              "label": "18",
+              "x": 691.41,
+              "y": 381.02,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-19",
+              "label": "19",
+              "x": 716.32,
+              "y": 374.41,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "stalls-h-20",
+              "label": "20",
+              "x": 741,
+              "y": 367,
+              "priceTierId": "standard",
+              "features": [
+                "aisle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stalls-j",
+          "label": "J",
+          "seats": [
+            {
+              "id": "stalls-j-1",
+              "label": "1",
+              "x": 246,
+              "y": 398,
+              "priceTierId": "value",
+              "features": [
+                "aisle"
+              ]
+            },
+            {
+              "id": "stalls-j-2",
+              "label": "2",
+              "x": 270.7,
+              "y": 405.48,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-3",
+              "label": "3",
+              "x": 295.62,
+              "y": 412.18,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-4",
+              "label": "4",
+              "x": 320.74,
+              "y": 418.12,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-5",
+              "label": "5",
+              "x": 346.03,
+              "y": 423.27,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-6",
+              "label": "6",
+              "x": 371.47,
+              "y": 427.64,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-7",
+              "label": "7",
+              "x": 397.02,
+              "y": 431.22,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-8",
+              "label": "8",
+              "x": 422.68,
+              "y": 434.01,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-9",
+              "label": "9",
+              "x": 448.41,
+              "y": 436,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-10",
+              "label": "10",
+              "x": 474.19,
+              "y": 437.2,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-11",
+              "label": "11",
+              "x": 500,
+              "y": 437.6,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-12",
+              "label": "12",
+              "x": 525.81,
+              "y": 437.2,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-13",
+              "label": "13",
+              "x": 551.59,
+              "y": 436,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-14",
+              "label": "14",
+              "x": 577.32,
+              "y": 434.01,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-15",
+              "label": "15",
+              "x": 602.98,
+              "y": 431.22,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-16",
+              "label": "16",
+              "x": 628.53,
+              "y": 427.64,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-17",
+              "label": "17",
+              "x": 653.97,
+              "y": 423.27,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-18",
+              "label": "18",
+              "x": 679.26,
+              "y": 418.12,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-19",
+              "label": "19",
+              "x": 704.38,
+              "y": 412.18,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-20",
+              "label": "20",
+              "x": 729.3,
+              "y": 405.48,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-j-21",
+              "label": "21",
+              "x": 754,
+              "y": 398,
+              "priceTierId": "value",
+              "features": [
+                "aisle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stalls-k",
+          "label": "K",
+          "seats": [
+            {
+              "id": "stalls-k-1",
+              "label": "1",
+              "x": 233,
+              "y": 429,
+              "priceTierId": "standard",
+              "features": [
+                "aisle",
+                "wheelchair",
+                "step-free"
+              ]
+            },
+            {
+              "id": "stalls-k-2",
+              "label": "2",
+              "x": 257.72,
+              "y": 436.53,
+              "priceTierId": "standard",
+              "features": [
+                "companion"
+              ]
+            },
+            {
+              "id": "stalls-k-3",
+              "label": "3",
+              "x": 282.65,
+              "y": 443.33,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-4",
+              "label": "4",
+              "x": 307.77,
+              "y": 449.39,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-5",
+              "label": "5",
+              "x": 333.06,
+              "y": 454.7,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-6",
+              "label": "6",
+              "x": 358.49,
+              "y": 459.26,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-7",
+              "label": "7",
+              "x": 384.05,
+              "y": 463.07,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-8",
+              "label": "8",
+              "x": 409.71,
+              "y": 466.12,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-9",
+              "label": "9",
+              "x": 435.45,
+              "y": 468.41,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-10",
+              "label": "10",
+              "x": 461.25,
+              "y": 469.94,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-11",
+              "label": "11",
+              "x": 487.08,
+              "y": 470.7,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-12",
+              "label": "12",
+              "x": 512.92,
+              "y": 470.7,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-13",
+              "label": "13",
+              "x": 538.75,
+              "y": 469.94,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-14",
+              "label": "14",
+              "x": 564.55,
+              "y": 468.41,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-15",
+              "label": "15",
+              "x": 590.29,
+              "y": 466.12,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-16",
+              "label": "16",
+              "x": 615.95,
+              "y": 463.07,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-17",
+              "label": "17",
+              "x": 641.51,
+              "y": 459.26,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-18",
+              "label": "18",
+              "x": 666.94,
+              "y": 454.7,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-19",
+              "label": "19",
+              "x": 692.23,
+              "y": 449.39,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-20",
+              "label": "20",
+              "x": 717.35,
+              "y": 443.33,
+              "priceTierId": "value"
+            },
+            {
+              "id": "stalls-k-21",
+              "label": "21",
+              "x": 742.28,
+              "y": 436.53,
+              "priceTierId": "standard",
+              "features": [
+                "companion"
+              ]
+            },
+            {
+              "id": "stalls-k-22",
+              "label": "22",
+              "x": 767,
+              "y": 429,
+              "priceTierId": "standard",
+              "features": [
+                "aisle",
+                "wheelchair",
+                "step-free"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "circle",
+      "name": "Circle",
+      "rows": [
+        {
+          "id": "circle-a",
+          "label": "A",
+          "seats": [
+            {
+              "id": "circle-a-1",
+              "label": "1",
+              "x": 200,
+              "y": 520,
+              "priceTierId": "standard",
+              "features": [
+                "aisle"
+              ]
+            },
+            {
+              "id": "circle-a-2",
+              "label": "2",
+              "x": 225.38,
+              "y": 527.6,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-3",
+              "label": "3",
+              "x": 250.95,
+              "y": 534.53,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-4",
+              "label": "4",
+              "x": 276.7,
+              "y": 540.78,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-5",
+              "label": "5",
+              "x": 302.6,
+              "y": 546.35,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-6",
+              "label": "6",
+              "x": 328.64,
+              "y": 551.23,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-7",
+              "label": "7",
+              "x": 354.8,
+              "y": 555.42,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-8",
+              "label": "8",
+              "x": 381.06,
+              "y": 558.91,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-9",
+              "label": "9",
+              "x": 407.4,
+              "y": 561.71,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-10",
+              "label": "10",
+              "x": 433.81,
+              "y": 563.81,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-11",
+              "label": "11",
+              "x": 460.27,
+              "y": 565.21,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-12",
+              "label": "12",
+              "x": 486.75,
+              "y": 565.91,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-13",
+              "label": "13",
+              "x": 513.25,
+              "y": 565.91,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-14",
+              "label": "14",
+              "x": 539.73,
+              "y": 565.21,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-15",
+              "label": "15",
+              "x": 566.19,
+              "y": 563.81,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-16",
+              "label": "16",
+              "x": 592.6,
+              "y": 561.71,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-17",
+              "label": "17",
+              "x": 618.94,
+              "y": 558.91,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-18",
+              "label": "18",
+              "x": 645.2,
+              "y": 555.42,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-19",
+              "label": "19",
+              "x": 671.36,
+              "y": 551.23,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-20",
+              "label": "20",
+              "x": 697.4,
+              "y": 546.35,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-21",
+              "label": "21",
+              "x": 723.3,
+              "y": 540.78,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-22",
+              "label": "22",
+              "x": 749.05,
+              "y": 534.53,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-23",
+              "label": "23",
+              "x": 774.62,
+              "y": 527.6,
+              "priceTierId": "standard"
+            },
+            {
+              "id": "circle-a-24",
+              "label": "24",
+              "x": 800,
+              "y": 520,
+              "priceTierId": "standard",
+              "features": [
+                "aisle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "circle-b",
+          "label": "B",
+          "seats": [
+            {
+              "id": "circle-b-1",
+              "label": "1",
+              "x": 188,
+              "y": 552,
+              "priceTierId": "value",
+              "features": [
+                "aisle"
+              ]
+            },
+            {
+              "id": "circle-b-2",
+              "label": "2",
+              "x": 213.26,
+              "y": 559.77,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-3",
+              "label": "3",
+              "x": 238.7,
+              "y": 566.89,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-4",
+              "label": "4",
+              "x": 264.33,
+              "y": 573.34,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-5",
+              "label": "5",
+              "x": 290.11,
+              "y": 579.12,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-6",
+              "label": "6",
+              "x": 316.04,
+              "y": 584.24,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-7",
+              "label": "7",
+              "x": 342.09,
+              "y": 588.68,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-8",
+              "label": "8",
+              "x": 368.24,
+              "y": 592.44,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-9",
+              "label": "9",
+              "x": 394.49,
+              "y": 595.52,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-10",
+              "label": "10",
+              "x": 420.8,
+              "y": 597.91,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-11",
+              "label": "11",
+              "x": 447.17,
+              "y": 599.63,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-12",
+              "label": "12",
+              "x": 473.58,
+              "y": 600.66,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-13",
+              "label": "13",
+              "x": 500,
+              "y": 601,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-14",
+              "label": "14",
+              "x": 526.42,
+              "y": 600.66,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-15",
+              "label": "15",
+              "x": 552.83,
+              "y": 599.63,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-16",
+              "label": "16",
+              "x": 579.2,
+              "y": 597.91,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-17",
+              "label": "17",
+              "x": 605.51,
+              "y": 595.52,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-18",
+              "label": "18",
+              "x": 631.76,
+              "y": 592.44,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-19",
+              "label": "19",
+              "x": 657.91,
+              "y": 588.68,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-20",
+              "label": "20",
+              "x": 683.96,
+              "y": 584.24,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-21",
+              "label": "21",
+              "x": 709.89,
+              "y": 579.12,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-22",
+              "label": "22",
+              "x": 735.67,
+              "y": 573.34,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-23",
+              "label": "23",
+              "x": 761.3,
+              "y": 566.89,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-24",
+              "label": "24",
+              "x": 786.74,
+              "y": 559.77,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-b-25",
+              "label": "25",
+              "x": 812,
+              "y": 552,
+              "priceTierId": "value",
+              "features": [
+                "aisle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "circle-c",
+          "label": "C",
+          "seats": [
+            {
+              "id": "circle-c-1",
+              "label": "1",
+              "x": 176,
+              "y": 584,
+              "priceTierId": "value",
+              "features": [
+                "aisle"
+              ]
+            },
+            {
+              "id": "circle-c-2",
+              "label": "2",
+              "x": 201.14,
+              "y": 591.93,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-3",
+              "label": "3",
+              "x": 226.48,
+              "y": 599.22,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-4",
+              "label": "4",
+              "x": 251.99,
+              "y": 605.86,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-5",
+              "label": "5",
+              "x": 277.66,
+              "y": 611.85,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-6",
+              "label": "6",
+              "x": 303.48,
+              "y": 617.18,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-7",
+              "label": "7",
+              "x": 329.42,
+              "y": 621.85,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-8",
+              "label": "8",
+              "x": 355.48,
+              "y": 625.86,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-9",
+              "label": "9",
+              "x": 381.63,
+              "y": 629.21,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-10",
+              "label": "10",
+              "x": 407.85,
+              "y": 631.89,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-11",
+              "label": "11",
+              "x": 434.14,
+              "y": 633.9,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-12",
+              "label": "12",
+              "x": 460.47,
+              "y": 635.24,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-13",
+              "label": "13",
+              "x": 486.82,
+              "y": 635.92,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-14",
+              "label": "14",
+              "x": 513.18,
+              "y": 635.92,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-15",
+              "label": "15",
+              "x": 539.53,
+              "y": 635.24,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-16",
+              "label": "16",
+              "x": 565.86,
+              "y": 633.9,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-17",
+              "label": "17",
+              "x": 592.15,
+              "y": 631.89,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-18",
+              "label": "18",
+              "x": 618.37,
+              "y": 629.21,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-19",
+              "label": "19",
+              "x": 644.52,
+              "y": 625.86,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-20",
+              "label": "20",
+              "x": 670.58,
+              "y": 621.85,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-21",
+              "label": "21",
+              "x": 696.52,
+              "y": 617.18,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-22",
+              "label": "22",
+              "x": 722.34,
+              "y": 611.85,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-23",
+              "label": "23",
+              "x": 748.01,
+              "y": 605.86,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-24",
+              "label": "24",
+              "x": 773.52,
+              "y": 599.22,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-25",
+              "label": "25",
+              "x": 798.86,
+              "y": 591.93,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-c-26",
+              "label": "26",
+              "x": 824,
+              "y": 584,
+              "priceTierId": "value",
+              "features": [
+                "aisle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "circle-d",
+          "label": "D",
+          "seats": [
+            {
+              "id": "circle-d-1",
+              "label": "1",
+              "x": 164,
+              "y": 616,
+              "priceTierId": "value",
+              "features": [
+                "aisle",
+                "restricted-view"
+              ]
+            },
+            {
+              "id": "circle-d-2",
+              "label": "2",
+              "x": 189.03,
+              "y": 624.08,
+              "priceTierId": "value",
+              "features": [
+                "restricted-view"
+              ]
+            },
+            {
+              "id": "circle-d-3",
+              "label": "3",
+              "x": 214.26,
+              "y": 631.52,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-4",
+              "label": "4",
+              "x": 239.67,
+              "y": 638.34,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-5",
+              "label": "5",
+              "x": 265.24,
+              "y": 644.52,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-6",
+              "label": "6",
+              "x": 290.95,
+              "y": 650.06,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-7",
+              "label": "7",
+              "x": 316.8,
+              "y": 654.95,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-8",
+              "label": "8",
+              "x": 342.76,
+              "y": 659.2,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-9",
+              "label": "9",
+              "x": 368.81,
+              "y": 662.8,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-10",
+              "label": "10",
+              "x": 394.95,
+              "y": 665.75,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-11",
+              "label": "11",
+              "x": 421.16,
+              "y": 668.05,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-12",
+              "label": "12",
+              "x": 447.41,
+              "y": 669.69,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-13",
+              "label": "13",
+              "x": 473.7,
+              "y": 670.67,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-14",
+              "label": "14",
+              "x": 500,
+              "y": 671,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-15",
+              "label": "15",
+              "x": 526.3,
+              "y": 670.67,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-16",
+              "label": "16",
+              "x": 552.59,
+              "y": 669.69,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-17",
+              "label": "17",
+              "x": 578.84,
+              "y": 668.05,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-18",
+              "label": "18",
+              "x": 605.05,
+              "y": 665.75,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-19",
+              "label": "19",
+              "x": 631.19,
+              "y": 662.8,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-20",
+              "label": "20",
+              "x": 657.24,
+              "y": 659.2,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-21",
+              "label": "21",
+              "x": 683.2,
+              "y": 654.95,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-22",
+              "label": "22",
+              "x": 709.05,
+              "y": 650.06,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-23",
+              "label": "23",
+              "x": 734.76,
+              "y": 644.52,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-24",
+              "label": "24",
+              "x": 760.33,
+              "y": 638.34,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-25",
+              "label": "25",
+              "x": 785.74,
+              "y": 631.52,
+              "priceTierId": "value"
+            },
+            {
+              "id": "circle-d-26",
+              "label": "26",
+              "x": 810.97,
+              "y": 624.08,
+              "priceTierId": "value",
+              "features": [
+                "restricted-view"
+              ]
+            },
+            {
+              "id": "circle-d-27",
+              "label": "27",
+              "x": 836,
+              "y": 616,
+              "priceTierId": "value",
+              "features": [
+                "aisle",
+                "restricted-view"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boxes",
+      "name": "Boxes",
+      "rows": [
+        {
+          "id": "boxes-l",
+          "label": "L",
+          "seats": [
+            {
+              "id": "boxes-l-1",
+              "label": "1",
+              "x": 70,
+              "y": 150,
+              "priceTierId": "box"
+            },
+            {
+              "id": "boxes-l-2",
+              "label": "2",
+              "x": 70,
+              "y": 176,
+              "priceTierId": "box"
+            },
+            {
+              "id": "boxes-l-3",
+              "label": "3",
+              "x": 70,
+              "y": 202,
+              "priceTierId": "box"
+            },
+            {
+              "id": "boxes-l-4",
+              "label": "4",
+              "x": 70,
+              "y": 228,
+              "priceTierId": "box"
+            }
+          ]
+        },
+        {
+          "id": "boxes-r",
+          "label": "R",
+          "seats": [
+            {
+              "id": "boxes-r-1",
+              "label": "1",
+              "x": 930,
+              "y": 228,
+              "priceTierId": "box"
+            },
+            {
+              "id": "boxes-r-2",
+              "label": "2",
+              "x": 930,
+              "y": 202,
+              "priceTierId": "box"
+            },
+            {
+              "id": "boxes-r-3",
+              "label": "3",
+              "x": 930,
+              "y": 176,
+              "priceTierId": "box"
+            },
+            {
+              "id": "boxes-r-4",
+              "label": "4",
+              "x": 930,
+              "y": 150,
+              "priceTierId": "box"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

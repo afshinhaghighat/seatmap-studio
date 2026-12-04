@@ -1,0 +1,65 @@
+{
+  "name": "seatmap-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A browser venue editor for theatre seat maps: draw curved rows, adjust single seats, assign price tiers and accessible seats, undo anything, and export JSON that React Seatmap Kit renders as-is.",
+  "keywords": [
+    "seat-map",
+    "venue-editor",
+    "ticketing",
+    "react",
+    "svg",
+    "zustand",
+    "zod",
+    "react-seatmap-kit"
+  ],
+  "homepage": "https://afshinhaghighat.github.io/seatmap-studio/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afshinhaghighat/seatmap-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/afshinhaghighat/seatmap-studio/issues"
+  },
+  "license": "MIT",
+  "author": "Afshin Haghighatnia <afshin.hagigat@gmail.com> (https://afshin.dev)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "seed": "UPDATE_SEED=1 vitest run src/seed",
+    "check": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "d3-selection": "^3.0.0",
+    "d3-zoom": "^3.0.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^4.1.0",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/d3-selection": "^3.0.11",
+    "@types/d3-zoom": "^3.0.8",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "jsdom": "^26.1.0",
+    "typescript": "^5.9.0",
+    "vite": "^8.0.0",
+    "vitest": "^5.0.0"
+  }
+}

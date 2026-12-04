@@ -1,0 +1,550 @@
+/*
+ * react-seatmap-kit — default styles.
+ *
+ * Every colour, size and radius is a CSS custom property, so you can theme the
+ * picker without overriding selectors. Seat states are also exposed as
+ * `data-status="available|selected|unavailable|invalid"` attributes on each
+ * seat (map and list) for deeper customisation. See docs/styling.md.
+ */
+.rsk-picker,
+:not(.rsk-picker *):is(.rsk-map, .rsk-list, .rsk-summary, .rsk-legend) {
+  --rsk-font: inherit;
+  --rsk-text: #1c1b22;
+  --rsk-muted: #5d5b68;
+  --rsk-surface: #ffffff;
+  --rsk-surface-2: #f4f3f8;
+  --rsk-border: #d9d7e2;
+  --rsk-accent: #4b3fd1;
+  --rsk-accent-contrast: #ffffff;
+  --rsk-focus: #ff8a00;
+  --rsk-radius: 10px;
+
+  --rsk-seat-available-fill: #ffffff;
+  --rsk-seat-available-stroke: #4b3fd1;
+  --rsk-seat-selected-fill: var(--rsk-accent);
+  --rsk-seat-selected-glyph: #ffffff;
+  --rsk-seat-unavailable-fill: #e4e2ea;
+  --rsk-seat-unavailable-stroke: #b9b6c4;
+  --rsk-seat-unavailable-glyph: #8d8a99;
+  --rsk-seat-invalid-fill: #fff1ef;
+  --rsk-seat-invalid-stroke: #c62f1d;
+  --rsk-seat-invalid-glyph: #c62f1d;
+  --rsk-warning-bg: #fff4e5;
+  --rsk-warning-text: #7a3d00;
+  --rsk-warning-border: #f2b46b;
+  --rsk-map-height: clamp(320px, 60vh, 640px);
+  --rsk-map-bg: var(--rsk-surface-2);
+  --rsk-stage-fill: #2b2840;
+  --rsk-stage-text: #ffffff;
+
+  font-family: var(--rsk-font);
+  color: var(--rsk-text);
+  box-sizing: border-box;
+}
+
+[data-rsk-theme='dark'] :is(.rsk-picker, :not(.rsk-picker *):is(.rsk-map, .rsk-list, .rsk-summary, .rsk-legend)),
+:is(.rsk-picker, .rsk-map, .rsk-list, .rsk-summary, .rsk-legend)[data-rsk-theme='dark'] {
+  --rsk-text: #ecebf3;
+  --rsk-muted: #a9a6b8;
+  --rsk-surface: #1a1922;
+  --rsk-surface-2: #23212e;
+  --rsk-border: #3a3749;
+  --rsk-accent: #8f86ff;
+  --rsk-accent-contrast: #12111a;
+  --rsk-seat-available-fill: #1a1922;
+  --rsk-seat-selected-glyph: #12111a;
+  --rsk-seat-unavailable-fill: #2e2c3a;
+  --rsk-seat-unavailable-stroke: #4a4759;
+  --rsk-seat-unavailable-glyph: #77748a;
+  --rsk-seat-invalid-fill: #3a1d1a;
+  --rsk-seat-invalid-stroke: #ff7a66;
+  --rsk-seat-invalid-glyph: #ff7a66;
+  --rsk-warning-bg: #3a2a12;
+  --rsk-warning-text: #ffd59e;
+  --rsk-warning-border: #8a5a1c;
+  --rsk-stage-fill: #3a3749;
+}
+
+.rsk-picker *,
+.rsk-picker *::before,
+.rsk-picker *::after {
+  box-sizing: inherit;
+}
+
+.rsk-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- controls ---------- */
+.rsk-btn {
+  font: inherit;
+  font-size: 0.875rem;
+  line-height: 1;
+  min-height: 36px;
+  min-width: 36px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid var(--rsk-border);
+  background: var(--rsk-surface);
+  color: var(--rsk-text);
+  cursor: pointer;
+}
+.rsk-btn:hover {
+  border-color: var(--rsk-accent);
+}
+.rsk-btn--icon {
+  padding: 0;
+  font-size: 1.125rem;
+}
+.rsk-btn--ghost {
+  border-color: transparent;
+  background: transparent;
+  color: var(--rsk-accent);
+  padding: 0 8px;
+}
+.rsk-btn:focus-visible,
+.rsk-tab:focus-visible,
+.rsk-select:focus-visible,
+.rsk-list__seat:focus-visible {
+  outline: 3px solid var(--rsk-focus);
+  outline-offset: 2px;
+}
+
+/* ---------- picker layout ---------- */
+.rsk-picker {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.rsk-picker__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 12px;
+}
+.rsk-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.8125rem;
+  color: var(--rsk-muted);
+}
+.rsk-select {
+  font: inherit;
+  font-size: 0.9375rem;
+  min-height: 40px;
+  min-width: 180px;
+  padding: 0 10px;
+  border-radius: 8px;
+  border: 1px solid var(--rsk-border);
+  background: var(--rsk-surface);
+  color: var(--rsk-text);
+}
+.rsk-tabs {
+  display: inline-flex;
+  border: 1px solid var(--rsk-border);
+  border-radius: 999px;
+  padding: 3px;
+  background: var(--rsk-surface);
+}
+.rsk-tab {
+  font: inherit;
+  font-size: 0.875rem;
+  min-height: 34px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--rsk-muted);
+  cursor: pointer;
+}
+.rsk-tab[aria-pressed='true'] {
+  background: var(--rsk-accent);
+  color: var(--rsk-accent-contrast);
+}
+.rsk-picker__body {
+  display: grid;
+  gap: 16px;
+}
+.rsk-picker__views {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.rsk-picker__panel {
+  min-width: 0;
+}
+.rsk-picker__panel[data-active='false'] {
+  display: none;
+}
+
+/* Wide containers: map and list side by side, summary underneath. */
+@container (min-width: 760px) {
+  .rsk-tabs {
+    display: none;
+  }
+  .rsk-picker__views {
+    grid-template-columns: minmax(0, 3fr) minmax(250px, 2fr);
+  }
+  .rsk-picker__panel[data-active='false'] {
+    display: block;
+  }
+  .rsk-picker__panel[data-panel='list'] {
+    max-height: calc(var(--rsk-map-height) + 48px);
+    overflow: auto;
+  }
+}
+
+.rsk-message {
+  margin: 0;
+  min-height: 0;
+  font-size: 0.9375rem;
+}
+.rsk-message:empty {
+  display: none;
+}
+.rsk-message[data-kind] {
+  padding: 10px 12px;
+  border-radius: var(--rsk-radius);
+  border: 1px solid var(--rsk-warning-border);
+  background: var(--rsk-warning-bg);
+  color: var(--rsk-warning-text);
+}
+
+.rsk-picker--error {
+  padding: 16px;
+  border: 1px solid var(--rsk-seat-invalid-stroke);
+  border-radius: var(--rsk-radius);
+  background: var(--rsk-seat-invalid-fill);
+}
+
+/* ---------- legend ---------- */
+.rsk-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  font-size: 0.8125rem;
+}
+.rsk-legend__group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.rsk-legend__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.rsk-legend__item .rsk-icon {
+  font-size: 1.1rem;
+}
+.rsk-legend__swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: var(--rsk-accent);
+}
+
+/* ---------- map ---------- */
+.rsk-map {
+  position: relative;
+  border: 1px solid var(--rsk-border);
+  border-radius: var(--rsk-radius);
+  background: var(--rsk-map-bg);
+  overflow: hidden;
+}
+.rsk-map__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--rsk-map-aspect, 4 / 3);
+  max-height: var(--rsk-map-height);
+  min-height: 260px;
+  touch-action: none; /* the map deliberately captures drag and pinch */
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+}
+.rsk-map__svg:active {
+  cursor: grabbing;
+}
+.rsk-map__controls {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 1;
+  display: flex;
+  gap: 4px;
+}
+.rsk-map__hint {
+  position: absolute;
+  left: 50%;
+  bottom: 12px;
+  transform: translateX(-50%);
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(20, 18, 30, 0.85);
+  color: #fff;
+  font-size: 0.8125rem;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 150ms;
+}
+.rsk-map__hint[data-visible] {
+  opacity: 1;
+}
+
+.rsk-stage rect {
+  fill: var(--rsk-stage-fill);
+}
+.rsk-stage text {
+  fill: var(--rsk-stage-text);
+  font-size: 18px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.rsk-section__label {
+  fill: var(--rsk-muted);
+  font-size: 15px;
+  font-weight: 600;
+}
+.rsk-row-labels text {
+  fill: var(--rsk-muted);
+  font-size: 10px;
+  font-weight: 600;
+}
+.rsk-section[data-dimmed] {
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.rsk-seat {
+  cursor: pointer;
+  outline: none;
+}
+.rsk-seat__hit {
+  fill: transparent;
+}
+.rsk-seat__ring {
+  fill: none;
+  stroke: var(--rsk-focus);
+  stroke-width: 3;
+  opacity: 0;
+}
+.rsk-seat:focus-visible .rsk-seat__ring {
+  opacity: 1;
+}
+.rsk-seat__shape {
+  stroke-width: 2;
+  transition: fill 120ms;
+}
+.rsk-seat__glyph {
+  stroke-width: 2.4;
+}
+.rsk-seat__label {
+  font-size: 9px;
+  font-weight: 600;
+  fill: var(--rsk-muted);
+  pointer-events: none;
+}
+
+[data-status='available'] > .rsk-seat__shape {
+  fill: var(--rsk-seat-available-fill);
+  /* --rsk-tier-color is set per seat from priceTiers[].color */
+  stroke: var(--rsk-tier-color, var(--rsk-seat-available-stroke));
+}
+.rsk-seat[data-status='available']:hover .rsk-seat__shape {
+  fill: var(--rsk-surface-2);
+}
+[data-status='selected'] > .rsk-seat__shape {
+  fill: var(--rsk-seat-selected-fill);
+  stroke: var(--rsk-seat-selected-fill);
+}
+[data-status='selected'] > .rsk-seat__glyph {
+  stroke: var(--rsk-seat-selected-glyph);
+}
+[data-status='unavailable'] > .rsk-seat__shape {
+  fill: var(--rsk-seat-unavailable-fill);
+  stroke: var(--rsk-seat-unavailable-stroke);
+}
+[data-status='unavailable'] > .rsk-seat__glyph {
+  stroke: var(--rsk-seat-unavailable-glyph);
+}
+.rsk-seat[data-status='unavailable'] {
+  cursor: not-allowed;
+}
+[data-status='invalid'] > .rsk-seat__shape {
+  fill: var(--rsk-seat-invalid-fill);
+  stroke: var(--rsk-seat-invalid-stroke);
+  stroke-dasharray: 4 2;
+}
+[data-status='invalid'] > .rsk-seat__glyph {
+  stroke: var(--rsk-seat-invalid-glyph);
+  fill: var(--rsk-seat-invalid-glyph);
+}
+
+/* ---------- list ---------- */
+.rsk-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.rsk-list__heading {
+  margin: 0 0 8px;
+  font-size: 0.9375rem;
+}
+.rsk-list__row {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  align-items: start;
+  gap: 8px;
+  padding: 6px 0;
+  border-top: 1px solid var(--rsk-border);
+}
+.rsk-list__row-label {
+  font-weight: 700;
+  color: var(--rsk-muted);
+  line-height: 40px;
+  text-align: center;
+}
+.rsk-list__seats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.rsk-list__seat {
+  font: inherit;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 10px;
+  border-radius: 8px;
+  border: 1px solid var(--rsk-border);
+  background: var(--rsk-surface);
+  color: var(--rsk-text);
+  cursor: pointer;
+}
+.rsk-list__seat-number {
+  font-weight: 600;
+  min-width: 1.5ch;
+}
+.rsk-list__seat-price {
+  font-size: 0.75rem;
+  color: var(--rsk-muted);
+}
+.rsk-list__seat[data-status='selected'] {
+  border-color: var(--rsk-accent);
+  box-shadow: inset 0 0 0 1px var(--rsk-accent);
+}
+.rsk-list__seat[data-status='unavailable'] {
+  background: var(--rsk-surface-2);
+  color: var(--rsk-muted);
+  cursor: not-allowed;
+}
+.rsk-list__seat[data-status='unavailable'] .rsk-list__seat-number {
+  text-decoration: line-through;
+}
+.rsk-list__seat[data-status='invalid'] {
+  border: 1px dashed var(--rsk-seat-invalid-stroke);
+  background: var(--rsk-seat-invalid-fill);
+}
+
+.rsk-icon {
+  flex: none;
+  overflow: visible;
+}
+.rsk-icon .rsk-seat__shape {
+  stroke-width: 2.5;
+}
+.rsk-icon .rsk-seat__glyph {
+  stroke-width: 3;
+}
+
+/* ---------- summary ---------- */
+.rsk-summary {
+  border: 1px solid var(--rsk-border);
+  border-radius: var(--rsk-radius);
+  background: var(--rsk-surface);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.rsk-summary__header,
+.rsk-summary__footer {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+.rsk-summary__title {
+  margin: 0;
+  font-size: 1rem;
+}
+.rsk-summary__count,
+.rsk-summary__meta,
+.rsk-summary__empty {
+  color: var(--rsk-muted);
+  font-size: 0.875rem;
+}
+.rsk-summary__empty {
+  margin: 0;
+}
+.rsk-summary__items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.rsk-summary__item {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border-top: 1px solid var(--rsk-border);
+}
+.rsk-summary__seat {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.rsk-summary__name {
+  font-weight: 600;
+}
+.rsk-summary__item[data-status='invalid'] .rsk-summary__name {
+  color: var(--rsk-seat-invalid-stroke);
+}
+.rsk-summary__warning {
+  color: var(--rsk-seat-invalid-stroke);
+}
+.rsk-summary__price {
+  font-variant-numeric: tabular-nums;
+}
+.rsk-summary__total strong {
+  font-size: 1.125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rsk-seat__shape,
+  .rsk-map__hint {
+    transition: none;
+  }
+}

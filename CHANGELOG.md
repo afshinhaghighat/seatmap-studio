@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Demo: refreshed color palette (blueprint blue and cyan) and typography (DM Sans).
+
 ## 0.1.0 · 2026-12-04
 
 First release.

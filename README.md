@@ -60,7 +60,7 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:5173/seatmap-studio/. Expected: the editor with *The Lantern Hall* on a drafting-paper sheet, and a status bar reading `The Lantern Hall · 285 seats · valid schemaVersion 1`.
+Open http://localhost:5173/seatmap-studio/. Expected: the editor with *The Lantern Hall* on a white sheet over a blueprint grid, and a status bar reading `The Lantern Hall · 285 seats · valid schemaVersion 1`.
 
 ### Check everything
 

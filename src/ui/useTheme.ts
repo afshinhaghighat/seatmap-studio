@@ -13,7 +13,7 @@ function initial(): Theme {
   return window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 }
 
-/** Drafting paper by day, blueprint by night. */
+/** Blueprint grid by day, deep blueprint by night. */
 export function useTheme() {
   const [theme, setTheme] = useState<Theme>(initial);
   useEffect(() => {

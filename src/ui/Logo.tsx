@@ -1,4 +1,4 @@
-/** A lantern made of seats: three curved rows under a warm glow. */
+/** A lantern made of seats: three curved rows under a cyan stage. */
 export function Logo({ size = 30 }: { size?: number }) {
   return (
     <svg className="logo" width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">

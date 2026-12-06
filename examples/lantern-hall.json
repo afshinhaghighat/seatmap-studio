@@ -20,7 +20,7 @@
       "id": "premium",
       "name": "Premium",
       "priceMinor": 6800,
-      "color": "#c2410c"
+      "color": "#be185d"
     },
     {
       "id": "standard",
@@ -32,13 +32,13 @@
       "id": "value",
       "name": "Value",
       "priceMinor": 2400,
-      "color": "#4f46e5"
+      "color": "#6d28d9"
     },
     {
       "id": "box",
       "name": "Box",
       "priceMinor": 8500,
-      "color": "#a16207"
+      "color": "#ca8a04"
     }
   ],
   "sections": [

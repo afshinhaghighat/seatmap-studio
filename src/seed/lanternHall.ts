@@ -17,10 +17,10 @@ export function buildLanternHall(): Venue {
     seatRadius: 10,
     stage: { x: 330, y: 34, width: 340, height: 64, label: 'Stage' },
     priceTiers: [
-      { id: 'premium', name: 'Premium', priceMinor: 6800, color: '#c2410c' },
+      { id: 'premium', name: 'Premium', priceMinor: 6800, color: '#be185d' },
       { id: 'standard', name: 'Standard', priceMinor: 4500, color: '#0f766e' },
-      { id: 'value', name: 'Value', priceMinor: 2400, color: '#4f46e5' },
-      { id: 'box', name: 'Box', priceMinor: 8500, color: '#a16207' },
+      { id: 'value', name: 'Value', priceMinor: 2400, color: '#6d28d9' },
+      { id: 'box', name: 'Box', priceMinor: 8500, color: '#ca8a04' },
     ],
     sections: [
       { id: 'stalls', name: 'Stalls', rows: [] },

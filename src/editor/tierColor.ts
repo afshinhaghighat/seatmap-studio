@@ -1,7 +1,7 @@
 import type { Venue } from 'react-seatmap-kit/core';
 
 /** Fallback palette for tiers without a colour, chosen to read on both themes. */
-export const TIER_PALETTE = ['#c2410c', '#0f766e', '#4f46e5', '#a16207', '#be185d', '#0369a1', '#4d7c0f', '#7c3aed'];
+export const TIER_PALETTE = ['#be185d', '#0f766e', '#6d28d9', '#ca8a04', '#0369a1', '#4d7c0f', '#c026d3', '#475569'];
 
 export function tierColor(venue: Venue, tierId: string): string {
   const i = venue.priceTiers.findIndex((t) => t.id === tierId);

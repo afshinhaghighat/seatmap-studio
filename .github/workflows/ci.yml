@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
-
+    types: [opened, synchronize, reopened, labeled, unlabeled]
 concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
@@ -39,3 +39,18 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e -- --trace off
+
+  changeset:
+    name: Changeset present
+    if: github.event_name == 'pull_request' && github.head_ref != 'changeset-release/main' && !contains(github.event.pull_request.labels.*.name, 'skip-changeset')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx changeset status --since=origin/${{ github.base_ref }}

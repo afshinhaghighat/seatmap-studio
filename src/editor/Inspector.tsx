@@ -28,13 +28,24 @@ import { useStudio } from '../store/studio';
 import { Card, NumberField, SelectField, SliderField, TextField, Toggle } from '../ui/fields';
 import { HistoryPanel } from './HistoryPanel';
 import { formatMoney, minorFactor, TIER_PALETTE, tierColor } from './tierColor';
+import {
+  Accessibility,
+  ArrowLeft,
+  ArrowRight,
+  EyeOff,
+  Footprints,
+  SeparatorVertical,
+  UsersRound,
+  X,
+  type LucideIcon,
+} from 'lucide-react';
 
-export const FEATURE_INFO: Record<(typeof SEAT_FEATURES)[number], { label: string; hint: string; icon: string }> = {
-  wheelchair: { label: 'Wheelchair space', hint: 'Drawn as a square in the editor and the buyer map', icon: '♿' },
-  companion: { label: 'Companion seat', hint: 'Next to a wheelchair space', icon: '◉' },
-  'step-free': { label: 'Step-free route', hint: 'Reachable without stairs', icon: '⤵' },
-  aisle: { label: 'Aisle seat', hint: 'At the end of a row', icon: '┆' },
-  'restricted-view': { label: 'Restricted view', hint: 'Pillar, overhang or sightline issue', icon: '◐' },
+export const FEATURE_INFO: Record<(typeof SEAT_FEATURES)[number], { label: string; hint: string; icon: LucideIcon }> = {
+  wheelchair: { label: 'Wheelchair space', hint: 'Drawn as a square in the editor and the buyer map', icon: Accessibility },
+  companion: { label: 'Companion seat', hint: 'Next to a wheelchair space', icon: UsersRound },
+  'step-free': { label: 'Step-free route', hint: 'Reachable without stairs', icon: Footprints },
+  aisle: { label: 'Aisle seat', hint: 'At the end of a row', icon: SeparatorVertical },
+  'restricted-view': { label: 'Restricted view', hint: 'Pillar, overhang or sightline issue', icon: EyeOff },
 };
 
 export function Inspector() {
@@ -186,7 +197,7 @@ function FeatureToggles({ ids }: { ids: string[] }) {
               key={f}
               label={info.label}
               hint={info.hint}
-              icon={info.icon}
+              icon={<info.icon size={15} aria-hidden />}
               checked={on === seats.length && on > 0}
               mixed={on > 0 && on < seats.length}
               testId={`feature-${f}`}
@@ -273,7 +284,7 @@ function RowPanel({ rowId }: { rowId: string }) {
       />
       <div className="btn-row wrap">
         <button type="button" className="btn" onClick={() => run(`Renumber row ${row.label} ${reversed ? 'left to right' : 'right to left'}`, (x) => renumberRow(x, row.id, { reverse: !reversed }))}>
-          Renumber {reversed ? '→' : '←'}
+          Renumber {reversed ? <ArrowRight size={16} aria-hidden /> : <ArrowLeft size={16} aria-hidden />}
         </button>
         <button type="button" className="btn" onClick={() => run(`Renumber row ${row.label} odd/even`, (x) => renumberRow(x, row.id, { start: 1, step: 2 }))}>
           Odd numbers
@@ -381,7 +392,7 @@ function VenuePanels({ venue }: { venue: Venue }) {
                   title={`Delete ${t.name}; its seats move to ${venue.priceTiers.find((p) => p.id !== t.id)!.name}`}
                   onClick={() => run(`Delete tier ${t.name}`, (x) => deleteTier(x, t.id, x.priceTiers.find((p) => p.id !== t.id)!.id))}
                 >
-                  ×
+                  <X aria-hidden />
                 </button>
               )}
             </li>
@@ -404,7 +415,7 @@ function VenuePanels({ venue }: { venue: Venue }) {
               <TextField label={`${s.rows.length} rows · ${counts.bySection.get(s.id) ?? 0} seats`} value={s.name} onCommit={(v) => run(`Rename section ${s.name} → ${v}`, (x) => renameSection(x, s.id, v))} />
               {venue.sections.length > 1 && (
                 <button type="button" className="icon-btn" aria-label={`Delete ${s.name}`} title={`Delete ${s.name} and its rows`} onClick={() => run(`Delete section ${s.name}`, (x) => deleteSection(x, s.id))}>
-                  ×
+                  <X aria-hidden />
                 </button>
               )}
             </li>

@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Demo: refreshed color palette (blueprint blue and cyan) and typography (DM Sans).
+- Demo: icons now come from Lucide.
 
 ## 0.1.0 · 2026-12-04
 

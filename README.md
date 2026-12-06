@@ -182,6 +182,10 @@ The full design, constraints and trade-offs are in the [case study](./docs/case-
 
 React 19, TypeScript (strict), SVG, Zustand 5 (with `persist`), Zod 4, Vite 8, Vitest 5, Playwright. Font: DM Sans.
 
+## Credits
+
+The studio's icons come from [Lucide](https://lucide.dev) (ISC).
+
 ## License
 
 [MIT](./LICENSE) © [Afshin Haghighatnia](https://afshin.dev)

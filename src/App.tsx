@@ -149,6 +149,10 @@ export function App() {
           <a href="https://afshin.dev" target="_blank" rel="noreferrer">
             Afshin Haghighatnia
           </a>
+          {' · '}Icons by{' '}
+          <a href="https://lucide.dev" target="_blank" rel="noreferrer">
+            Lucide
+          </a>
         </span>
       </footer>
 

@@ -15,7 +15,7 @@
 [Case study](./docs/case-study.md) ·
 [Acceptance checks](./docs/acceptance.md)
 
-<a href="https://afshinhaghighat.github.io/seatmap-studio/"><img src="./docs/assets/editor-2026-12-05.webp" alt="Seatmap Studio editor: a curved theatre plan on a blueprint grid, a new row being drawn with a 23-seat ghost preview, and the row tool settings in the inspector" width="100%" /></a>
+<a href="https://afshinhaghighat.github.io/seatmap-studio/"><img src="./docs/assets/editor-2026-12-06.webp" alt="Seatmap Studio editor: a curved theatre plan on a blueprint grid, a new row being drawn with a 23-seat ghost preview, and the row tool settings in the inspector" width="100%" /></a>
 
 </div>
 
@@ -123,13 +123,13 @@ export function ChooseSeats({ availability }) {
 ## Screens
 
 <p align="center">
-  <img src="./docs/assets/dark-row-2026-12-05.webp" alt="Dark blueprint theme: row G selected and bent with the curve slider, the row inspector showing spacing, curve, renumber and duplicate controls" width="49%" />
-  <img src="./docs/assets/buyer-preview-2026-12-05.webp" alt="Buyer preview: the exported venue rendered by React Seatmap Kit with simulated sales, two seats selected, live props and an event log" width="49%" />
+  <img src="./docs/assets/dark-row-2026-12-06.webp" alt="Dark blueprint theme: row G selected and bent with the curve slider, the row inspector showing spacing, curve, renumber and duplicate controls" width="49%" />
+  <img src="./docs/assets/buyer-preview-2026-12-06.webp" alt="Buyer preview: the exported venue rendered by React Seatmap Kit with simulated sales, two seats selected, live props and an event log" width="49%" />
 </p>
 <p align="center">
-  <img src="./docs/assets/import-rejected-2026-12-05.webp" alt="Import panel rejecting a file with duplicate seat IDs, listing the JSON path, and confirming the current layout is unchanged" width="74%" />
+  <img src="./docs/assets/import-rejected-2026-12-06.webp" alt="Import panel rejecting a file with duplicate seat IDs, listing the JSON path, and confirming the current layout is unchanged" width="74%" />
   &nbsp;
-  <img src="./docs/assets/phone-2026-12-05.webp" alt="The studio on a phone: tool rail above the plan, inspector below" width="22%" />
+  <img src="./docs/assets/phone-2026-12-06.webp" alt="The studio on a phone: tool rail above the plan, inspector below" width="22%" />
 </p>
 
 ## How it works

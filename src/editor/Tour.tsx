@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { findRow } from '../core/commands';
 import { useStudio } from '../store/studio';
+import { ArrowRight, Check, X } from 'lucide-react';
 
 const KEY = 'seatmap-studio:tour';
 
@@ -107,7 +108,7 @@ export function Tour() {
           <h3>Seven things to try</h3>
         </div>
         <button type="button" className="icon-btn" aria-label="Hide tour" onClick={() => save({ ...state, open: false })}>
-          ×
+          <X aria-hidden />
         </button>
       </header>
       <div className="tour-progress" aria-hidden="true">
@@ -119,7 +120,7 @@ export function Tour() {
           return (
             <li key={step.title} className={done ? 'is-done' : undefined}>
               <span className="step-num" aria-hidden="true">
-                {done ? '✓' : i + 1}
+                {done ? <Check size={14} strokeWidth={3} /> : i + 1}
               </span>
               <div>
                 <strong>{step.title}</strong>
@@ -132,7 +133,7 @@ export function Tour() {
                     if (!done) save({ ...state, done: [...state.done, i] });
                   }}
                 >
-                  {step.action} →
+                  {step.action} <ArrowRight size={14} aria-hidden />
                 </button>
               </div>
             </li>

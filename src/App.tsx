@@ -10,7 +10,7 @@ import { useStudio, type View } from './store/studio';
 import { downloadText, JsonView } from './views/JsonView';
 import { Logo } from './ui/Logo';
 import { useTheme } from './ui/useTheme';
-import { Moon, Redo2, Sun, Undo2 } from 'lucide-react';
+import { Moon, Redo2, Sun, Undo2, X } from 'lucide-react';
 
 // The buyer preview pulls in React Seatmap Kit and d3-zoom; load it on first use.
 const PreviewView = lazy(() => import('./views/PreviewView').then((m) => ({ default: m.PreviewView })));
@@ -157,7 +157,7 @@ export function App() {
           <header>
             <h3>Keyboard shortcuts</h3>
             <button type="button" className="icon-btn" onClick={() => setShowKeys(false)} aria-label="Close">
-              ×
+              <X aria-hidden />
             </button>
           </header>
           <dl>

@@ -6,6 +6,7 @@ import duplicateIds from '../../examples/broken-duplicate-ids.json?raw';
 import unknownTier from '../../examples/broken-unknown-tier.json?raw';
 import studioTheatre from '../../examples/studio-theatre.studio.json?raw';
 import lanternHall from '../../examples/lantern-hall.json?raw';
+import { ArrowRight, Check } from 'lucide-react';
 
 type Format = 'venue' | 'studio';
 
@@ -102,10 +103,16 @@ export function JsonView() {
               setTimeout(() => setCopied(false), 1500);
             }}
           >
-            {copied ? 'Copied ✓' : 'Copy'}
+            {copied ? (
+              <>
+                Copied <Check size={15} strokeWidth={2.5} aria-hidden />
+              </>
+            ) : (
+              'Copy'
+            )}
           </button>
           <button type="button" className="btn" onClick={() => setView('preview')}>
-            Open buyer preview →
+            Open buyer preview <ArrowRight size={15} aria-hidden />
           </button>
         </div>
       </section>

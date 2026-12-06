@@ -1191,6 +1191,9 @@ kbd {
 }
 
 .tour-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   position: absolute;
   left: 16px;
   bottom: 16px;
@@ -1204,7 +1207,7 @@ kbd {
   font-size: 13px;
 }
 
-.tour-pill span {
+.tour-pill svg {
   color: var(--accent);
 }
 

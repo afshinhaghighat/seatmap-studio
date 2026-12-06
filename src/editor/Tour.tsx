@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { findRow } from '../core/commands';
 import { useStudio } from '../store/studio';
-import { ArrowRight, Check, X } from 'lucide-react';
+import { ArrowRight, Check, Sparkles, X } from 'lucide-react';
 
 const KEY = 'seatmap-studio:tour';
 
@@ -95,7 +95,7 @@ export function Tour() {
   if (!state.open) {
     return (
       <button type="button" className="tour-pill" onClick={() => save({ ...state, open: true })}>
-        <span aria-hidden="true">✦</span> Tour · {state.done.length}/{STEPS.length}
+        <Sparkles size={15} aria-hidden /> Tour · {state.done.length}/{STEPS.length}
       </button>
     );
   }

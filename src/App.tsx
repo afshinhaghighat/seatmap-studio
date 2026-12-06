@@ -10,6 +10,7 @@ import { useStudio, type View } from './store/studio';
 import { downloadText, JsonView } from './views/JsonView';
 import { Logo } from './ui/Logo';
 import { useTheme } from './ui/useTheme';
+import { Moon, Redo2, Sun, Undo2 } from 'lucide-react';
 
 // The buyer preview pulls in React Seatmap Kit and d3-zoom; load it on first use.
 const PreviewView = lazy(() => import('./views/PreviewView').then((m) => ({ default: m.PreviewView })));
@@ -80,14 +81,10 @@ export function App() {
         <div className="top-actions">
           <div className="btn-group">
             <button type="button" className="icon-btn lg" onClick={undo} disabled={!canUndo} aria-label={undoLabel ? `Undo ${undoLabel}` : 'Undo'} title={undoLabel ? `Undo: ${undoLabel} (⌘Z)` : 'Nothing to undo'} data-testid="undo">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M9 7L4 12l5 5M4 12h11a5 5 0 010 10h-2" fill="none" />
-              </svg>
+              <Undo2 aria-hidden />
             </button>
             <button type="button" className="icon-btn lg" onClick={redo} disabled={!canRedo} aria-label={redoLabel ? `Redo ${redoLabel}` : 'Redo'} title={redoLabel ? `Redo: ${redoLabel} (⇧⌘Z)` : 'Nothing to redo'} data-testid="redo">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M15 7l5 5-5 5M20 12H9a5 5 0 000 10h2" fill="none" />
-              </svg>
+              <Redo2 aria-hidden />
             </button>
           </div>
           <button type="button" className="btn" onClick={() => setView('json')}>
@@ -97,16 +94,7 @@ export function App() {
             Export<span className="hide-sm"> JSON</span>
           </button>
           <button type="button" className="icon-btn lg" onClick={toggle} aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`} title="Toggle theme">
-            {theme === 'dark' ? (
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <circle cx="12" cy="12" r="4" />
-                <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" fill="none" />
-              </svg>
-            ) : (
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z" />
-              </svg>
-            )}
+            {theme === 'dark' ? <Sun aria-hidden /> : <Moon aria-hidden />}
           </button>
         </div>
       </header>

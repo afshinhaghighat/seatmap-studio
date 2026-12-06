@@ -377,16 +377,7 @@ kbd {
 .tool svg {
   width: 19px;
   height: 19px;
-  stroke: currentColor;
   stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  fill: currentColor;
-}
-
-.icon-btn svg path[fill='none'],
-.tool svg path[fill='none'] {
-  fill: none;
 }
 
 .ghost-btn,

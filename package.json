@@ -36,7 +36,10 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "seed": "UPDATE_SEED=1 vitest run src/seed",
-    "check": "npm run typecheck && npm test && npm run build"
+    "check": "npm run typecheck && npm test && npm run build",
+    "changeset": "changeset",
+    "version-packages": "node scripts/version.mjs",
+    "release": "node scripts/release.mjs"
   },
   "dependencies": {
     "d3-selection": "^3.0.0",
@@ -47,6 +50,8 @@
     "zustand": "^5.0.8"
   },
   "devDependencies": {
+    "@changesets/changelog-github": "^2.0.1",
+    "@changesets/cli": "^3.1.0",
     "@playwright/test": "1.63.0",
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.3.0",

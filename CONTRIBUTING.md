@@ -17,6 +17,8 @@ npm test
 npm run test:e2e   # builds and serves the app on :4173
 ```
 
+Then add a changeset with `npx changeset`: `patch` for fixes, docs and demo changes, `minor` for new features, with one line for the changelog. See [RELEASING.md](./RELEASING.md).
+
 ## Where things go
 
 - New venue edits belong in `src/core/commands.ts` as pure `venue → venue` functions with unit tests. Call them from the UI through `useStudio.getState().run(label, fn)` so they're undoable.

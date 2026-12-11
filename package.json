@@ -1,6 +1,6 @@
 {
   "name": "seatmap-studio",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "A browser venue editor for theatre seat maps: draw curved rows, adjust single seats, assign price tiers and accessible seats, undo anything, and export JSON that React Seatmap Kit renders as-is.",
   "keywords": [
